@@ -132,8 +132,8 @@ DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
 # In settings.py
 EMAIL_BACKEND = 'django.core.mail.backends.smtp.EmailBackend'
 EMAIL_HOST = 'smtp.gmail.com'
-CONTACT_EMAIL = 'sabrinaprity898@gmail.com'  # Your email address
-EMAIL_HOST_USER = 'sabrinaprity898@gmail.com'  # Your email address
-EMAIL_HOST_PASSWORD = 'uxtefugimesbcjyd'  # App Password or regular password
+CONTACT_EMAIL = 'romman.gazi.international@gmail.com'  # Your email address
+EMAIL_HOST_USER = 'romman.gazi.international@gmail.com'  # Your email address
+EMAIL_HOST_PASSWORD = 'xwysjgrutnzqkcbe'  # App Password or regular password
 EMAIL_PORT = 465  # SMTP port for SSL
 EMAIL_USE_SSL = True  # Use SSL for secure connection
